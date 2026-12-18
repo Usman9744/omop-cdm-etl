@@ -1,0 +1,22 @@
+source_vocabulary_id,source_code,source_code_description,target_concept_id,target_concept_name,target_domain_id,target_vocabulary_id
+ICD10,E11,Type 2 diabetes mellitus,201826,Type 2 diabetes mellitus,Condition,SNOMED
+ICD10,I10,Essential (primary) hypertension,320128,Essential hypertension,Condition,SNOMED
+ICD10,I50,Heart failure,316139,Heart failure,Condition,SNOMED
+ICD10,I48,Atrial fibrillation and flutter,313217,Atrial fibrillation,Condition,SNOMED
+ICD10,J18,"Pneumonia, organism unspecified",255848,Pneumonia,Condition,SNOMED
+ICD10,J44,Other chronic obstructive pulmonary disease,255573,Chronic obstructive pulmonary disease,Condition,SNOMED
+ICD10,J45,Asthma,317009,Asthma,Condition,SNOMED
+ICD10,E78,Disorders of lipoprotein metabolism,432867,Hyperlipidemia,Condition,SNOMED
+ICD10,E66,Obesity,433736,Obesity,Condition,SNOMED
+ICD10,N18,Chronic kidney disease,46271022,Chronic kidney disease,Condition,SNOMED
+LOCAL_LAB,HBA1C_P,HbA1c whole blood (local),3004410,Hemoglobin A1c/Hemoglobin.total in Blood,Measurement,LOINC
+LOCAL_LAB,GLU_S,Glucose serum (local),3004501,Glucose [Mass/volume] in Serum or Plasma,Measurement,LOINC
+LOCAL_LAB,CREA_S,Creatinine serum (local),3016723,Creatinine [Mass/volume] in Serum or Plasma,Measurement,LOINC
+LOCAL_LAB,LDL_C,LDL cholesterol calculated (local),3028437,Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation,Measurement,LOINC
+LOCAL_SEX,M,male,8507,MALE,Gender,Gender
+LOCAL_SEX,F,female,8532,FEMALE,Gender,Gender
+LOCAL_VISIT,STAT,stationaer (inpatient),9201,Inpatient Visit,Visit,Visit
+LOCAL_VISIT,AMB,ambulant (outpatient),9202,Outpatient Visit,Visit,Visit
+LOCAL_VISIT,NOTF,Notfall (emergency),9203,Emergency Room Visit,Visit,Visit
+LOCAL_UNIT,%,percent,8554,percent,Unit,UCUM
+LOCAL_UNIT,mg/dl,milligram per deciliter,8840,milligram per deciliter,Unit,UCUM
